@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="79ffd929-72b4-4290-9b35-63568a4e62cd" name="更改" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="casual_simulation_test" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/community/sim_func/data/xy/basement/xy_lanes_ue.json" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="2iltl1kTeugjuIWLc09AMphd2aO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.casual_simulation_simulator.executor": "Run",
+    "Python.connect_parking_spaces_to_lanes.executor": "Run",
+    "Python.coord_transform.executor": "Run",
+    "Python.debug.executor": "Run",
+    "Python.demo.executor": "Run",
+    "Python.forces.executor": "Run",
+    "Python.geojson2map_for_ue_fixz.executor": "Run",
+    "Python.globals.executor": "Run",
+    "Python.graph_construction_tools.executor": "Run",
+    "Python.map2geojson_for_ue_fixz.executor": "Run",
+    "Python.obstacle_handler.executor": "Run",
+    "Python.obstacles.executor": "Run",
+    "Python.road_net.executor": "Run",
+    "Python.scene.executor": "Run",
+    "Python.simulet.executor": "Run",
+    "Python.social_force_simulate.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.test2.executor": "Run",
+    "Python.tool_functions.executor": "Run",
+    "Python.ys_a_star.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/lihan/Developer/pro_repos/CitySimulator/community_demo/community/sim_func/data",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.常规",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/community/sim_func/data" />
+      <recent name="$PROJECT_DIR$/community/sim_func/MapConverterForUE/data" />
+      <recent name="$PROJECT_DIR$/community/sim_func/data/xy/basement" />
+      <recent name="$PROJECT_DIR$/community/sim_func/data/hk/basement" />
+      <recent name="$PROJECT_DIR$/community/sim_func/data/xy" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/community/sim_func/MapConverterForUE/data" />
+      <recent name="$PROJECT_DIR$/community/sim_func/data/hk/basement" />
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.social_force_simulate">
+    <configuration name="geojson2map_for_ue_fixz" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="community" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/community/sim_func/MapConverterForUE" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/community/sim_func/MapConverterForUE/geojson2map_for_ue_fixz.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="globals" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="community" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/globals.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="map2geojson_for_ue_fixz" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="community" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/community/sim_func/MapConverterForUE" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/community/sim_func/MapConverterForUE/map2geojson_for_ue_fixz.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="road_net" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="community" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/community/sim_func" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/community/sim_func/road_net.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="social_force_simulate" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="community" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/social_force_simulate.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.social_force_simulate" />
+        <item itemvalue="Python.geojson2map_for_ue_fixz" />
+        <item itemvalue="Python.map2geojson_for_ue_fixz" />
+        <item itemvalue="Python.globals" />
+        <item itemvalue="Python.road_net" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-PY-251.26927.90" />
+        <option value="bundled-python-sdk-41e8cd69c857-64d779b69b7a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.26927.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="79ffd929-72b4-4290-9b35-63568a4e62cd" name="更改" comment="" />
+      <created>1720077138309</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1720077138309</updated>
+      <workItem from="1720077139435" duration="305000" />
+      <workItem from="1720077456090" duration="173081000" />
+      <workItem from="1721273509570" duration="10372000" />
+      <workItem from="1721734000277" duration="565000" />
+      <workItem from="1721834120854" duration="36660000" />
+      <workItem from="1722310646350" duration="483000" />
+      <workItem from="1722332504953" duration="6000" />
+      <workItem from="1722332516619" duration="16951000" />
+      <workItem from="1722428342401" duration="109000" />
+      <workItem from="1722429259282" duration="34831000" />
+      <workItem from="1722582018221" duration="6359000" />
+      <workItem from="1722596596676" duration="57242000" />
+      <workItem from="1723002634322" duration="51000" />
+      <workItem from="1723002691948" duration="43067000" />
+      <workItem from="1723298160428" duration="90244000" />
+      <workItem from="1723990541752" duration="9876000" />
+      <workItem from="1724042171334" duration="163000" />
+      <workItem from="1724042720947" duration="571000" />
+      <workItem from="1724072054762" duration="24149000" />
+      <workItem from="1724393923450" duration="143000" />
+      <workItem from="1724395664782" duration="197000" />
+      <workItem from="1724396220101" duration="188000" />
+      <workItem from="1724396425755" duration="256000" />
+      <workItem from="1724397310044" duration="15834000" />
+      <workItem from="1724730186943" duration="53148000" />
+      <workItem from="1725107479552" duration="199000" />
+      <workItem from="1725107695268" duration="28947000" />
+      <workItem from="1725428606810" duration="70681000" />
+      <workItem from="1725976245588" duration="44703000" />
+      <workItem from="1726551446262" duration="1376000" />
+      <workItem from="1726796866099" duration="23958000" />
+      <workItem from="1727167636109" duration="6958000" />
+      <workItem from="1727343190591" duration="6389000" />
+      <workItem from="1727370903335" duration="111388000" />
+      <workItem from="1728441834625" duration="3103000" />
+      <workItem from="1728445060925" duration="14992000" />
+      <workItem from="1728549826671" duration="67552000" />
+      <workItem from="1729049558710" duration="8937000" />
+      <workItem from="1729089142082" duration="2010000" />
+      <workItem from="1729139670133" duration="35843000" />
+      <workItem from="1729308050579" duration="28343000" />
+      <workItem from="1729655230665" duration="10803000" />
+      <workItem from="1729702199223" duration="18841000" />
+      <workItem from="1729777461627" duration="1787000" />
+      <workItem from="1729794515972" duration="44655000" />
+      <workItem from="1730176265482" duration="8355000" />
+      <workItem from="1730432537438" duration="6046000" />
+      <workItem from="1730508617578" duration="1960000" />
+      <workItem from="1730734442019" duration="37263000" />
+      <workItem from="1730989095894" duration="6691000" />
+      <workItem from="1731399765556" duration="10067000" />
+      <workItem from="1731674661467" duration="32485000" />
+      <workItem from="1732092247808" duration="67531000" />
+      <workItem from="1733213651349" duration="1711000" />
+      <workItem from="1733215786031" duration="1338000" />
+      <workItem from="1733232874129" duration="26000" />
+      <workItem from="1733899592853" duration="8846000" />
+      <workItem from="1733976744787" duration="850000" />
+      <workItem from="1733978125121" duration="11000" />
+      <workItem from="1733978337475" duration="17762000" />
+      <workItem from="1734428396611" duration="3858000" />
+      <workItem from="1734510933603" duration="9878000" />
+      <workItem from="1734528285545" duration="14935000" />
+      <workItem from="1734706367828" duration="619000" />
+      <workItem from="1735808910546" duration="8950000" />
+      <workItem from="1742197170786" duration="672000" />
+      <workItem from="1742287670245" duration="833000" />
+      <workItem from="1744439247118" duration="50435000" />
+      <workItem from="1744861685279" duration="414000" />
+      <workItem from="1744863525716" duration="3000" />
+      <workItem from="1744863531573" duration="17008000" />
+      <workItem from="1755252535061" duration="5555000" />
+      <workItem from="1755336147144" duration="1307000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/casual_simulation_test" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/community$ys_a_star.coverage" NAME="ys_a_star 覆盖结果" MODIFIED="1723138089130" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community_demo$graph_construction_tools.coverage" NAME="graph_construction_tools Coverage Results" MODIFIED="1725969048821" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community$social_force_simulate.coverage" NAME="social_force_simulate 覆盖结果" MODIFIED="1724378483506" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/community_demo$connect_parking_spaces_to_lanes.coverage" NAME="connect_parking_spaces_to_lanes Coverage Results" MODIFIED="1727448011441" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community_demo$casual_simulation_simulator.coverage" NAME="casual_simulation_simulator 覆盖结果" MODIFIED="1729674412617" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community_demo$road_net.coverage" NAME="road_net 覆盖结果" MODIFIED="1733909902492" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community$scene.coverage" NAME="scene 覆盖结果" MODIFIED="1724092801217" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func/Pysocialforce" />
+    <SUITE FILE_PATH="coverage/community$forces.coverage" NAME="forces 覆盖结果" MODIFIED="1721971686060" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func/Pysocialforce" />
+    <SUITE FILE_PATH="coverage/community$test.coverage" NAME="test 覆盖结果" MODIFIED="1723660401707" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/community$test2.coverage" NAME="test2 覆盖结果" MODIFIED="1723571174782" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/community_demo$tool_functions.coverage" NAME="tool_functions 覆盖结果" MODIFIED="1730438523318" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/community$casual_simulation_simulator.coverage" NAME="casual_simulation_simulator Coverage Results" MODIFIED="1724504599759" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community$tool_functions.coverage" NAME="tool_functions 覆盖结果" MODIFIED="1724073642990" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/community_demo$debug.coverage" NAME="debug 覆盖结果" MODIFIED="1730913235936" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community$obstacle_handler.coverage" NAME="obstacle_handler 覆盖结果" MODIFIED="1722394306883" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func/basement" />
+    <SUITE FILE_PATH="coverage/community_demo$demo.coverage" NAME="demo Coverage Results" MODIFIED="1725005298759" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/community_demo$geojson2map_for_ue_fixz.coverage" NAME="geojson2map_for_ue_fixz 覆盖结果" MODIFIED="1744860427113" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func/MapConverterForUE" />
+    <SUITE FILE_PATH="coverage/community_demo$simulet.coverage" NAME="simulet Coverage Results" MODIFIED="1727513923047" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func/TrafficSimulator" />
+    <SUITE FILE_PATH="coverage/community_demo$coord_transform.coverage" NAME="coord_transform 覆盖结果" MODIFIED="1733909876705" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community_demo$globals.coverage" NAME="globals 覆盖结果" MODIFIED="1735809074822" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/community_demo$map2geojson_for_ue_fixz.coverage" NAME="map2geojson_for_ue_fixz 覆盖结果" MODIFIED="1744857790932" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func/MapConverterForUE" />
+    <SUITE FILE_PATH="coverage/community$obstacles.coverage" NAME="obstacles Coverage Results" MODIFIED="1724588537913" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community_demo$obstacles.coverage" NAME="obstacles 覆盖结果" MODIFIED="1729771822739" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/community/sim_func" />
+    <SUITE FILE_PATH="coverage/community_demo$social_force_simulate.coverage" NAME="social_force_simulate 覆盖结果" MODIFIED="1745156019210" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/community_demo$test.coverage" NAME="test 覆盖结果" MODIFIED="1732367751181" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>

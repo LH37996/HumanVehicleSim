@@ -1,0 +1,5385 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        32244.8,
+                        2000.0,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        2000.0,
+                        19.0
+                    ],
+                    [
+                        32244.8,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000001,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        2000.0,
+                        19.0
+                    ],
+                    [
+                        23932.4,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000002,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23932.4,
+                        2000.0,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000003,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        6319.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000004,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        6319.0,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000005,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        6319.0,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        4990.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000006,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        4990.2,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        6319.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000007,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        4990.2,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000008,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        4990.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000009,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000010,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        2000.0,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000011,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        31465.9,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000012,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        31465.9,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000013,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23221.7,
+                        6319.0,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        6319.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000014,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        6319.0,
+                        19.0
+                    ],
+                    [
+                        23221.7,
+                        6319.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000015,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        29737.1,
+                        4990.2,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        4990.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000016,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        4990.2,
+                        19.0
+                    ],
+                    [
+                        29737.1,
+                        4990.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000017,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        31465.9,
+                        3618.5,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000018,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ],
+                    [
+                        31465.9,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000019,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ],
+                    [
+                        18580.0,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000020,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        18580.0,
+                        3618.5,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000021,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        18580.0,
+                        3618.5,
+                        19.0
+                    ],
+                    [
+                        18580.0,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000022,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        18580.0,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        18580.0,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000023,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23221.7,
+                        6319.0,
+                        19.0
+                    ],
+                    [
+                        23221.7,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000024,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23221.7,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        23221.7,
+                        6319.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000025,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23221.7,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        17600.0,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000026,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        17600.0,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        23221.7,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000027,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        17600.0,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        17600.0,
+                        4379.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000028,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        17600.0,
+                        4379.2,
+                        19.0
+                    ],
+                    [
+                        17600.0,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000029,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        17600.0,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        11467.1,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000030,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11467.1,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        17600.0,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000031,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11467.1,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        11467.1,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000032,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11467.1,
+                        5300.0,
+                        19.0
+                    ],
+                    [
+                        11467.1,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000033,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        5300.0,
+                        19.0
+                    ],
+                    [
+                        11467.1,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000034,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11467.1,
+                        5300.0,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000035,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11467.1,
+                        5300.0,
+                        19.0
+                    ],
+                    [
+                        14224.1,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000036,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        14224.1,
+                        5300.0,
+                        19.0
+                    ],
+                    [
+                        11467.1,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000037,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        4163.6,
+                        5300.0,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000038,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        5300.0,
+                        19.0
+                    ],
+                    [
+                        4163.6,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000039,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        5300.0,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        2597.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000040,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        2597.0,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000041,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        2597.0,
+                        19.0
+                    ],
+                    [
+                        191.6,
+                        2597.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000042,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        191.6,
+                        2597.0,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        2597.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000043,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        2597.0,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000044,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        2597.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000045,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        7366.8,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000046,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        7366.8,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000047,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        9184.4,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        11375.2,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000048,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11375.2,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        9184.4,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000049,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11375.2,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        18580.0,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000050,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        18580.0,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        11375.2,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000051,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        18580.0,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        22183.0,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000052,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22183.0,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        18580.0,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000053,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11375.2,
+                        642.4,
+                        19.0
+                    ],
+                    [
+                        11375.2,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000054,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11375.2,
+                        -1729.5,
+                        19.0
+                    ],
+                    [
+                        11375.2,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000055,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11375.2,
+                        -1729.5,
+                        19.0
+                    ],
+                    [
+                        191.6,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000056,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        191.6,
+                        -1729.5,
+                        19.0
+                    ],
+                    [
+                        11375.2,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000057,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        11375.2,
+                        -1729.5,
+                        19.0
+                    ],
+                    [
+                        17993.7,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000058,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        17993.7,
+                        -1729.5,
+                        19.0
+                    ],
+                    [
+                        11375.2,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000059,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        191.6,
+                        2597.0,
+                        19.0
+                    ],
+                    [
+                        191.6,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000060,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        191.6,
+                        -1729.5,
+                        19.0
+                    ],
+                    [
+                        191.6,
+                        2597.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000061,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        14800.0,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000062,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        14800.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000063,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000064,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000065,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000066,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000067,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ],
+                    [
+                        29553.4,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000068,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        29553.4,
+                        11871.0,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000069,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ],
+                    [
+                        21020.8,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000070,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        21020.8,
+                        11871.0,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000071,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        21020.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000072,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        21020.8,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000073,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000074,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        9837.1,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000075,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000076,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        9837.1,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000077,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        9837.1,
+                        19.0
+                    ],
+                    [
+                        27908.2,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000078,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27908.2,
+                        9837.1,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000079,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        9837.1,
+                        19.0
+                    ],
+                    [
+                        23221.7,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000080,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23221.7,
+                        9837.1,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000081,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23221.7,
+                        9837.1,
+                        19.0
+                    ],
+                    [
+                        23221.7,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000082,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23221.7,
+                        7604.9,
+                        19.0
+                    ],
+                    [
+                        23221.7,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000083,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000084,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000085,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000086,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000087,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000088,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000089,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000090,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000091,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000092,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000093,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000094,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000095,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000096,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000097,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000098,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000099,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        21020.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000100,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        21020.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000101,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000102,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000103,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000104,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000105,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000106,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000107,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000108,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000109,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000110,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000111,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000112,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000113,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000114,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000115,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000116,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000117,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000118,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000119,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000120,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000121,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000122,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000123,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000124,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000125,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000126,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000127,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        31217.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000128,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        31217.8,
+                        14609.4,
+                        19.0
+                    ],
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000129,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000130,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000131,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000132,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000133,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000134,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000135,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        31217.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000136,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        31217.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000137,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000138,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000139,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000140,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ],
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000141,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6,
+                "walk_lane_width": 1.0,
+                "walk_lane_offset": 0.0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        32244.8,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000000,
+                "in_ways": [
+                    10000001
+                ],
+                "out_ways": [
+                    10000000
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        27908.2,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000001,
+                "in_ways": [
+                    10000000,
+                    10000003,
+                    10000010
+                ],
+                "out_ways": [
+                    10000001,
+                    10000002,
+                    10000011
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        23932.4,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000002,
+                "in_ways": [
+                    10000002
+                ],
+                "out_ways": [
+                    10000003
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        27908.2,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000003,
+                "in_ways": [
+                    10000005,
+                    10000012,
+                    10000077
+                ],
+                "out_ways": [
+                    10000004,
+                    10000013,
+                    10000076
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        27908.2,
+                        6319.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000004,
+                "in_ways": [
+                    10000004,
+                    10000007,
+                    10000014
+                ],
+                "out_ways": [
+                    10000005,
+                    10000006,
+                    10000015
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        27908.2,
+                        4990.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000005,
+                "in_ways": [
+                    10000006,
+                    10000009,
+                    10000016
+                ],
+                "out_ways": [
+                    10000007,
+                    10000008,
+                    10000017
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        27908.2,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000006,
+                "in_ways": [
+                    10000008,
+                    10000011,
+                    10000018,
+                    10000021
+                ],
+                "out_ways": [
+                    10000009,
+                    10000010,
+                    10000019,
+                    10000020
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        31465.9,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000007,
+                "in_ways": [
+                    10000013
+                ],
+                "out_ways": [
+                    10000012
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        23221.7,
+                        6319.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000008,
+                "in_ways": [
+                    10000015,
+                    10000025
+                ],
+                "out_ways": [
+                    10000014,
+                    10000024
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        29737.1,
+                        4990.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000009,
+                "in_ways": [
+                    10000017
+                ],
+                "out_ways": [
+                    10000016
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        31465.9,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000010,
+                "in_ways": [
+                    10000019
+                ],
+                "out_ways": [
+                    10000018
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        18580.0,
+                        3618.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000011,
+                "in_ways": [
+                    10000020,
+                    10000023
+                ],
+                "out_ways": [
+                    10000021,
+                    10000022
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        18580.0,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000012,
+                "in_ways": [
+                    10000022,
+                    10000050,
+                    10000053
+                ],
+                "out_ways": [
+                    10000023,
+                    10000051,
+                    10000052
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        23221.7,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000013,
+                "in_ways": [
+                    10000024,
+                    10000027,
+                    10000082
+                ],
+                "out_ways": [
+                    10000025,
+                    10000026,
+                    10000083
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        17600.0,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000014,
+                "in_ways": [
+                    10000026,
+                    10000029,
+                    10000031
+                ],
+                "out_ways": [
+                    10000027,
+                    10000028,
+                    10000030
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        17600.0,
+                        4379.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000015,
+                "in_ways": [
+                    10000028
+                ],
+                "out_ways": [
+                    10000029
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        11467.1,
+                        7604.9,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000016,
+                "in_ways": [
+                    10000030,
+                    10000033
+                ],
+                "out_ways": [
+                    10000031,
+                    10000032
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        11467.1,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000017,
+                "in_ways": [
+                    10000032,
+                    10000034,
+                    10000037
+                ],
+                "out_ways": [
+                    10000033,
+                    10000035,
+                    10000036
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        9184.4,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000018,
+                "in_ways": [
+                    10000035,
+                    10000038,
+                    10000041
+                ],
+                "out_ways": [
+                    10000034,
+                    10000039,
+                    10000040
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        14224.1,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000019,
+                "in_ways": [
+                    10000036
+                ],
+                "out_ways": [
+                    10000037
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        4163.6,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000020,
+                "in_ways": [
+                    10000039
+                ],
+                "out_ways": [
+                    10000038
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        9184.4,
+                        2597.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000021,
+                "in_ways": [
+                    10000040,
+                    10000043,
+                    10000045
+                ],
+                "out_ways": [
+                    10000041,
+                    10000042,
+                    10000044
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        191.6,
+                        2597.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000022,
+                "in_ways": [
+                    10000042,
+                    10000061
+                ],
+                "out_ways": [
+                    10000043,
+                    10000060
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        9184.4,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000023,
+                "in_ways": [
+                    10000044,
+                    10000047,
+                    10000049
+                ],
+                "out_ways": [
+                    10000045,
+                    10000046,
+                    10000048
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        7366.8,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000024,
+                "in_ways": [
+                    10000046
+                ],
+                "out_ways": [
+                    10000047
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        11375.2,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000025,
+                "in_ways": [
+                    10000048,
+                    10000051,
+                    10000055
+                ],
+                "out_ways": [
+                    10000049,
+                    10000050,
+                    10000054
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        22183.0,
+                        642.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000026,
+                "in_ways": [
+                    10000052
+                ],
+                "out_ways": [
+                    10000053
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        11375.2,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000027,
+                "in_ways": [
+                    10000054,
+                    10000057,
+                    10000059
+                ],
+                "out_ways": [
+                    10000055,
+                    10000056,
+                    10000058
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        191.6,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000028,
+                "in_ways": [
+                    10000056,
+                    10000060
+                ],
+                "out_ways": [
+                    10000057,
+                    10000061
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        17993.7,
+                        -1729.5,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000029,
+                "in_ways": [
+                    10000058
+                ],
+                "out_ways": [
+                    10000059
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        26000.0,
+                        14800.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000030,
+                "in_ways": [
+                    10000063
+                ],
+                "out_ways": [
+                    10000062
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        26000.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000031,
+                "in_ways": [
+                    10000062,
+                    10000065,
+                    10000073,
+                    10000123
+                ],
+                "out_ways": [
+                    10000063,
+                    10000064,
+                    10000072,
+                    10000122
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        26000.0,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000032,
+                "in_ways": [
+                    10000064,
+                    10000067,
+                    10000091,
+                    10000139
+                ],
+                "out_ways": [
+                    10000065,
+                    10000066,
+                    10000090,
+                    10000138
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        26000.0,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000033,
+                "in_ways": [
+                    10000066,
+                    10000069,
+                    10000071,
+                    10000075
+                ],
+                "out_ways": [
+                    10000067,
+                    10000068,
+                    10000070,
+                    10000074
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        29553.4,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000034,
+                "in_ways": [
+                    10000068
+                ],
+                "out_ways": [
+                    10000069
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        21020.8,
+                        11871.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000035,
+                "in_ways": [
+                    10000070
+                ],
+                "out_ways": [
+                    10000071
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        21020.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000036,
+                "in_ways": [
+                    10000072
+                ],
+                "out_ways": [
+                    10000073
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        26000.0,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000037,
+                "in_ways": [
+                    10000074,
+                    10000079,
+                    10000081
+                ],
+                "out_ways": [
+                    10000075,
+                    10000078,
+                    10000080
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        27908.2,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000038,
+                "in_ways": [
+                    10000076,
+                    10000078
+                ],
+                "out_ways": [
+                    10000077,
+                    10000079
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        23221.7,
+                        9837.1,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000039,
+                "in_ways": [
+                    10000080,
+                    10000083
+                ],
+                "out_ways": [
+                    10000081,
+                    10000082
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        22497.4,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000040,
+                "in_ways": [
+                    10000085,
+                    10000106,
+                    10000108,
+                    10000109
+                ],
+                "out_ways": [
+                    10000084,
+                    10000107,
+                    10000108,
+                    10000109
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        22016.6,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000041,
+                "in_ways": [
+                    10000084,
+                    10000102,
+                    10000103,
+                    10000105
+                ],
+                "out_ways": [
+                    10000085,
+                    10000102,
+                    10000103,
+                    10000104
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        27332.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000042,
+                "in_ways": [
+                    10000087,
+                    10000122,
+                    10000124,
+                    10000125
+                ],
+                "out_ways": [
+                    10000086,
+                    10000123,
+                    10000124,
+                    10000125
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        28076.1,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000043,
+                "in_ways": [
+                    10000086,
+                    10000118,
+                    10000119,
+                    10000121
+                ],
+                "out_ways": [
+                    10000087,
+                    10000118,
+                    10000119,
+                    10000120
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        30047.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000044,
+                "in_ways": [
+                    10000089,
+                    10000138,
+                    10000140,
+                    10000141
+                ],
+                "out_ways": [
+                    10000088,
+                    10000139,
+                    10000140,
+                    10000141
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        30981.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000045,
+                "in_ways": [
+                    10000088,
+                    10000130,
+                    10000131,
+                    10000133
+                ],
+                "out_ways": [
+                    10000089,
+                    10000130,
+                    10000131,
+                    10000132
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        24209.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000046,
+                "in_ways": [
+                    10000090,
+                    10000092,
+                    10000093,
+                    10000095
+                ],
+                "out_ways": [
+                    10000091,
+                    10000092,
+                    10000093,
+                    10000094
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        23236.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000047,
+                "in_ways": [
+                    10000094,
+                    10000096,
+                    10000097,
+                    10000107
+                ],
+                "out_ways": [
+                    10000095,
+                    10000096,
+                    10000097,
+                    10000106
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        21029.5,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000048,
+                "in_ways": [
+                    10000098,
+                    10000099,
+                    10000101,
+                    10000104
+                ],
+                "out_ways": [
+                    10000098,
+                    10000099,
+                    10000100,
+                    10000105
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        21020.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000049,
+                "in_ways": [
+                    10000100
+                ],
+                "out_ways": [
+                    10000101
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        28560.2,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000050,
+                "in_ways": [
+                    10000110,
+                    10000111,
+                    10000113,
+                    10000120
+                ],
+                "out_ways": [
+                    10000110,
+                    10000111,
+                    10000112,
+                    10000121
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        29545.4,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000051,
+                "in_ways": [
+                    10000112,
+                    10000114,
+                    10000115,
+                    10000117
+                ],
+                "out_ways": [
+                    10000113,
+                    10000114,
+                    10000115,
+                    10000116
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        30529.0,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000052,
+                "in_ways": [
+                    10000116,
+                    10000126,
+                    10000127,
+                    10000129
+                ],
+                "out_ways": [
+                    10000117,
+                    10000126,
+                    10000127,
+                    10000128
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        31217.8,
+                        14609.4,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000053,
+                "in_ways": [
+                    10000128
+                ],
+                "out_ways": [
+                    10000129
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        30982.1,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000054,
+                "in_ways": [
+                    10000132,
+                    10000134,
+                    10000135,
+                    10000137
+                ],
+                "out_ways": [
+                    10000133,
+                    10000134,
+                    10000135,
+                    10000136
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        31217.8,
+                        13232.8,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000055,
+                "in_ways": [
+                    10000136
+                ],
+                "out_ways": [
+                    10000137
+                ]
+            }
+        }
+    ]
+}

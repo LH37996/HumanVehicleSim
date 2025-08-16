@@ -1,0 +1,9 @@
+{
+    "scenario": "water",
+    "config": {
+        "sandbag": 1,
+        "waterline_alarm": 0,
+        "waterpump_alarm": 0,
+        "rain_level": 3
+    }
+}

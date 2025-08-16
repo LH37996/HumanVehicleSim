@@ -1,0 +1,269 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        548.4,
+                        5305.4,
+                        25.0
+                    ],
+                    [
+                        4163.6,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        17591.3,
+                        1356.4,
+                        25.0
+                    ],
+                    [
+                        17600.0,
+                        4379.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000001,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        21421.3,
+                        1917.5,
+                        25.0
+                    ],
+                    [
+                        23932.4,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000002,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        26072.8,
+                        17391.8,
+                        25.0
+                    ],
+                    [
+                        26000.0,
+                        14800.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000003,
+                "lanes": 1,
+                "highway": "residential",
+                "max_speed": 3.0,
+                "name": "",
+                "width": 2.6
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        548.4,
+                        5305.4,
+                        25.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000000,
+                "in_ways": [],
+                "out_ways": [
+                    10000000
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        4163.6,
+                        5300.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000001,
+                "in_ways": [
+                    10000000
+                ],
+                "out_ways": []
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        17591.3,
+                        1356.4,
+                        25.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000002,
+                "in_ways": [],
+                "out_ways": [
+                    10000001
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        17600.0,
+                        4379.2,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000003,
+                "in_ways": [
+                    10000001
+                ],
+                "out_ways": []
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        21421.3,
+                        1917.5,
+                        25.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000004,
+                "in_ways": [],
+                "out_ways": [
+                    10000002
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        23932.4,
+                        2000.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000005,
+                "in_ways": [
+                    10000002
+                ],
+                "out_ways": []
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        26072.8,
+                        17391.8,
+                        25.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000006,
+                "in_ways": [],
+                "out_ways": [
+                    10000003
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "MultiPoint",
+                "coordinates": [
+                    [
+                        26000.0,
+                        14800.0,
+                        19.0
+                    ]
+                ]
+            },
+            "properties": {
+                "id": 10000000007,
+                "in_ways": [
+                    10000003
+                ],
+                "out_ways": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+syntax = "proto3";
+
+package protos.community;
+
+enum PersonType {
+  PERSON_TYPE_UNSPECIFIED = 0;
+  PERSON_TYPE_CAR = 1;
+  PERSON_TYPE_PEDESTRIAN = 2;
+}
+
+message Person {
+  int32 id =1;
+  PersonType type =2;
+  float direction =3;
+  float x=4;
+  float y=5;
+  int32 floor =6;
+  int32 marker=7; //消失marker
+  float go_to_x=8;//将会出现的x,y,f1oor
+  float go_to_y=9;
+  int32 go_to_floor = 10;
+  int32 appear_time = 11;//未来用户出现的时间
+  float blood = 12;
+  int32 show_marker =13;
+}
+
+message PersonStat {
+  int32 person_num = 1; // 总人口数量
+  int32 registered_num = 2; // 户籍人口数量
+  int32 floating_num = 3; // 流动人口数量
+  int32 new_registered_num = 4; // 新增户籍人口数量
+  int32 new_floating_num = 5; // 新增流动人口数量
+  repeated int32 regional_distribution = 6; // 区域分布
+  repeated int32 type_distribution = 7; // 类型分布
+  repeated int32 behavior_distribution = 8; // 行为分布
+}
+
+message PersonTripStat {
+  int32 car = 1;
+  int32 bus = 2;
+  int32 walk = 3;
+  int32 subway = 4;
+} 

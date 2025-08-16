@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+package protos.community;
+import "protos/community/sim.proto";
+
+message WaterSituation {
+  float flow_speed = 2;    // 流速
+  float runoff_range = 3;  // 径流范围
+  float runoff_speed = 4;  // 径流速度
+  float weather_index = 5; // 气象指数
+  float water_level = 6;   // 积水深度(m)
+}
+
+message CrowdDamageWater {
+  repeated int32 regional_distribution = 2; // 区域分布
+  repeated int32 casualties = 3;            // 伤亡人数
+  repeated int32 property_damage = 4;       // 财产损失
+  repeated int32 car_damage = 5;            // 车辆损失
+}
+
+message WaterPerson {
+  int32 id = 1;
+  PersonType type = 2;
+  float direction = 3;
+  float x = 4;
+  float y = 5;
+  float z = 14;
+  int32 floor = 6;
+  int32 marker = 7;  //消失marker
+  float go_to_x = 8; //将会出现的x,y,floor
+  float go_to_y = 9;
+  int32 go_to_floor = 10;
+  int32 appear_time = 11; //未来用户出现的时间
+  float blood = 12;       //人或车的健康情况
+  int32 show_marker = 13; //是否展示当前人
+  float escape_time = 15; //车的逃生时间
+}
